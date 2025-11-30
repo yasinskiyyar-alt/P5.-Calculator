@@ -1,0 +1,95 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Segoe UI", Tahoma, sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #1e1e1e;
+}
+
+.calculator {
+    background: #2a2a2a;
+    padding: 20px;
+    border-radius: 18px;
+    width: 320px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.35);
+}
+
+.display {
+    background: #000;
+    color: #0aff9d;
+    font-size: 2.6rem;
+    padding: 20px;
+    text-align: right;
+    border-radius: 10px;
+    margin-bottom: 20px;
+    min-height: 60px;
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    overflow: hidden;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+}
+
+.btn {
+    padding: 18px;
+    font-size: 1.3rem;
+    background: #3a3a3a;
+    color: #fff;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.1s ease;
+}
+
+.btn:hover {
+    background: #4a4a4a;
+}
+
+.btn:active {
+    transform: scale(0.95);
+}
+
+.operator {
+    background: #ff9f0a;
+}
+
+.operator:hover {
+    background: #ffb238;
+}
+
+.equals {
+    background: #1e90ff;
+    grid-column: span 1;
+}
+
+.equals:hover {
+    background: #47a5ff;
+}
+
+.clear {
+    background: #cf2a2a;
+    color: #fff;
+    grid-column: span 4;
+}
+
+.clear:hover {
+    background: #e04646;
+}
+
+/* Для великих кнопок, якщо потрібно
+.clear {
+    grid-column: span 4;
+}
+*/
